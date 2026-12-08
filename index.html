@@ -1,5 +1,6 @@
 
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -296,21 +297,32 @@
 
         <!-- ASSIGNMENT 3 -->
 
-        <div class="project-card">
+    
+<!-- ASSIGNMENT 3 -->
 
-            <span class="project-number">Assignment 03</span>
+<div class="project-card">
 
-            <i data-lucide="code"></i>
+    <span class="project-number">Assignment 03</span>
 
-            <h3>Exercise 4.4</h3>
+    <i data-lucide="puzzle"></i>
 
-            <p>Programming Assignment</p>
+    <h3>Local Search Algorithms</h3>
 
-            <span class="project-pending">
-                Coming soon
-            </span>
+    <p>Exercise 4.4 — Advanced Search</p>
 
-        </div>
+    <button class="project-button"
+            id="local-button"
+            aria-controls="local-project"
+            aria-expanded="false"
+            type="button"
+            onclick="toggleLocalProject()">
+
+        View Project +
+
+    </button>
+
+</div>
+
 
         <!-- ASSIGNMENT 4 -->
 
@@ -630,6 +642,655 @@
         </div>
 
     </div>
+
+<!-- LOCAL SEARCH ALGORITHMS PROJECT DETAILS -->
+
+<div class="project-panel" id="local-project" hidden>
+
+    <div class="project-header">
+
+        <span>PROGRAMMING ASSIGNMENT 03 | TEAM D</span>
+
+        <h3>Experimental Evaluation of Local Search Algorithms</h3>
+
+        <p>8-Puzzle and 8-Queens</p>
+
+        <p>November 17, 2026</p>
+
+    </div>
+
+    <div class="project-content">
+
+        <h3>Project Objective</h3>
+
+        <p>
+            The objective of this assignment was to
+            experimentally evaluate four local search
+            algorithms using the 8-Puzzle and 8-Queens
+            problems.
+        </p>
+
+        <p>
+            Our team compared their success rates,
+            computational effort, and execution times
+            to understand the advantages and limitations
+            of each search strategy.
+        </p>
+
+        <h3>Key Results</h3>
+
+        <div class="metrics-grid">
+
+            <div class="metric-card">
+                <i data-lucide="flask-conical"></i>
+                <strong>1,600</strong>
+                <span>Reported Trials</span>
+            </div>
+
+            <div class="metric-card">
+                <i data-lucide="target"></i>
+                <strong>93.5%</strong>
+                <span>Best 8-Queens Success</span>
+            </div>
+
+            <div class="metric-card">
+                <i data-lucide="puzzle"></i>
+                <strong>49.5%</strong>
+                <span>Best 8-Puzzle Success</span>
+            </div>
+
+        </div>
+
+        <h3>Problems Evaluated</h3>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+
+                <i data-lucide="puzzle"></i>
+
+                <h3>8-Puzzle</h3>
+
+                <svg viewBox="0 0 150 150"
+                     width="100%"
+                     style="max-width: 190px;"
+                     role="img"
+                     aria-label="Illustrative solved 8-Puzzle board">
+
+                    <g fill="#174b30">
+                        <rect x="2" y="2" width="46" height="46" rx="4"/>
+                        <rect x="52" y="2" width="46" height="46" rx="4"/>
+                        <rect x="102" y="2" width="46" height="46" rx="4"/>
+                        <rect x="2" y="52" width="46" height="46" rx="4"/>
+                        <rect x="52" y="52" width="46" height="46" rx="4"/>
+                        <rect x="102" y="52" width="46" height="46" rx="4"/>
+                        <rect x="2" y="102" width="46" height="46" rx="4"/>
+                        <rect x="52" y="102" width="46" height="46" rx="4"/>
+                    </g>
+
+                    <rect x="102" y="102"
+                          width="46" height="46"
+                          rx="4" fill="#d5dfd2"/>
+
+                    <g fill="white"
+                       font-size="23"
+                       text-anchor="middle">
+
+                        <text x="25" y="33">1</text>
+                        <text x="75" y="33">2</text>
+                        <text x="125" y="33">3</text>
+                        <text x="25" y="83">4</text>
+                        <text x="75" y="83">5</text>
+                        <text x="125" y="83">6</text>
+                        <text x="25" y="133">7</text>
+                        <text x="75" y="133">8</text>
+
+                    </g>
+
+                </svg>
+
+                <p>
+                    The goal is to reach an ordered
+                    configuration by sliding tiles.
+                    Manhattan distance was used to
+                    evaluate the current state.
+                </p>
+
+            </div>
+
+            <div class="project-card">
+
+                <i data-lucide="grid-3x3"></i>
+
+                <h3>8-Queens</h3>
+
+                <svg viewBox="0 0 160 160"
+                     width="100%"
+                     style="max-width: 190px;"
+                     role="img"
+                     aria-label="Illustrative non-attacking 8-Queens configuration">
+
+                    <defs>
+
+                        <pattern id="queens-board"
+                                 width="40"
+                                 height="40"
+                                 patternUnits="userSpaceOnUse">
+
+                            <rect width="40"
+                                  height="40"
+                                  fill="#fffefa"/>
+
+                            <rect x="20" y="0"
+                                  width="20" height="20"
+                                  fill="#91a28b"/>
+
+                            <rect x="0" y="20"
+                                  width="20" height="20"
+                                  fill="#91a28b"/>
+
+                        </pattern>
+
+                    </defs>
+
+                    <rect width="160"
+                          height="160"
+                          fill="url(#queens-board)"/>
+
+                    <g fill="#174b30"
+                       font-size="19"
+                       text-anchor="middle">
+
+                        <text x="10" y="16">&#9819;</text>
+                        <text x="30" y="96">&#9819;</text>
+                        <text x="50" y="156">&#9819;</text>
+                        <text x="70" y="116">&#9819;</text>
+                        <text x="90" y="56">&#9819;</text>
+                        <text x="110" y="136">&#9819;</text>
+                        <text x="130" y="36">&#9819;</text>
+                        <text x="150" y="76">&#9819;</text>
+
+                    </g>
+
+                </svg>
+
+                <p>
+                    The goal is to place eight queens
+                    on a chessboard without any attacking
+                    pairs. The objective function was
+                    based on the number of conflicts.
+                </p>
+
+            </div>
+
+        </div>
+
+        <p>
+            <small>
+                Illustrative goal configurations.
+            </small>
+        </p>
+
+        <h3>Algorithms Evaluated</h3>
+
+        <ul class="project-list">
+
+            <li>
+                <strong>Steepest-Ascent Hill Climbing:</strong>
+                Evaluates neighboring states and selects
+                the one that provides the greatest improvement.
+            </li>
+
+            <li>
+                <strong>First-Choice Hill Climbing:</strong>
+                Selects a randomly encountered neighboring
+                state that improves the current state.
+            </li>
+
+            <li>
+                <strong>Random-Restart Hill Climbing:</strong>
+                Performs additional search attempts from
+                alternative configurations to reduce the
+                effect of local optima.
+            </li>
+
+            <li>
+                <strong>Simulated Annealing:</strong>
+                Can temporarily accept worse states
+                to explore the search space and
+                potentially escape local optima.
+            </li>
+
+        </ul>
+
+        <h3>Experimental Methodology</h3>
+
+        <ul class="project-list">
+
+            <li>100 instances of the 8-Puzzle problem.</li>
+
+            <li>100 instances of the 8-Queens problem.</li>
+
+            <li>Four local search algorithms.</li>
+
+            <li>Two repetitions per instance and algorithm.</li>
+
+            <li>200 trials per algorithm and problem.</li>
+
+            <li>1,600 total reported experimental trials.</li>
+
+            <li>Python and AIMA search implementations.</li>
+
+            <li>Google Colab, NumPy, Pandas and Matplotlib.</li>
+
+        </ul>
+
+        <h3>Interactive Experimental Results</h3>
+
+        <div class="project-chart">
+
+            <label for="local-problem">
+                <strong>Select Problem</strong>
+            </label>
+
+            <select id="local-problem"
+                    onchange="updateLocalChart()"
+                    style="width: 100%; padding: 12px;
+                    margin: 10px 0 20px;
+                    border: 1px solid #91a28b;
+                    border-radius: 6px;
+                    background: #f5f1e5;
+                    color: #174b30;">
+
+                <option value="queens">8-Queens</option>
+
+                <option value="puzzle">8-Puzzle</option>
+
+            </select>
+
+            <label for="local-metric">
+                <strong>Select Metric</strong>
+            </label>
+
+            <select id="local-metric"
+                    onchange="updateLocalChart()"
+                    style="width: 100%; padding: 12px;
+                    margin: 10px 0 20px;
+                    border: 1px solid #91a28b;
+                    border-radius: 6px;
+                    background: #f5f1e5;
+                    color: #174b30;">
+
+                <option value="success">Success Rate (%)</option>
+
+                <option value="effort">Mean Objective Evaluations</option>
+
+                <option value="time">Mean Execution Time (ms)</option>
+
+            </select>
+
+            <div id="local-chart-results"
+                 aria-live="polite">
+            </div>
+
+            <p id="local-chart-note"></p>
+
+        </div>
+
+        <h3>Results and Analysis</h3>
+
+        <p>
+            Random-restart hill climbing achieved the
+            highest success rate in the 8-Queens
+            experiments, reaching a valid solution
+            in 93.5% of the trials.
+        </p>
+
+        <p>
+            However, this improvement required
+            considerably more objective-function
+            evaluations than steepest-ascent
+            hill climbing.
+        </p>
+
+        <p>
+            In the 8-Puzzle experiments, the fixed-start
+            restart variant achieved the highest reported
+            success rate of 49.5%.
+        </p>
+
+        <p>
+            Simulated annealing achieved a success rate
+            of 58.5% in 8-Queens but only 7% in 8-Puzzle.
+            These differences demonstrate that algorithm
+            performance depends on the problem and the
+            experimental configuration.
+        </p>
+
+        <h3>Experimental Limitations</h3>
+
+        <ul class="project-list">
+
+            <li>
+                Only two repetitions were performed
+                per instance and algorithm.
+            </li>
+
+            <li>
+                Simulated annealing used a fixed
+                parameter configuration.
+            </li>
+
+            <li>
+                Execution times may vary depending
+                on the computing environment.
+            </li>
+
+            <li>
+                The 8-Puzzle restart variant repeated
+                attempts from the same initial board,
+                unlike conventional random-start restarting.
+            </li>
+
+            <li>
+                No confidence intervals or statistical
+                significance tests were reported.
+            </li>
+
+        </ul>
+
+        <h3>Team Participation</h3>
+
+        <p>
+            This assignment was completed as a
+            collaborative project by Team D.
+            The experimental results and technical
+            report represent the work of the team.
+        </p>
+
+        <h3>Learning Reflection</h3>
+
+        <p>
+            This assignment illustrates how local search
+            algorithms can become trapped in local optima
+            and how different search strategies attempt
+            to overcome these limitations.
+        </p>
+
+        <p>
+            Comparing the 8-Puzzle and 8-Queens results
+            demonstrates that an algorithm that performs
+            well in one situation may not necessarily
+            perform well in another.
+        </p>
+
+        <p>
+            Another important takeaway is that greater
+            computational effort does not automatically
+            guarantee a better solution. Experimental
+            evidence is essential when selecting an
+            appropriate algorithm for a particular problem.
+        </p>
+
+        <h3>Future Improvements</h3>
+
+        <p>
+            Future experiments could include more
+            repetitions, different evaluation functions,
+            alternative simulated annealing schedules,
+            and statistical confidence intervals.
+        </p>
+
+        <h3>Generative AI Usage</h3>
+
+        <p>
+            According to our team report, generative AI
+            was used to support experimental code
+            development, organize the technical report,
+            and prepare supporting documentation.
+        </p>
+
+        <p>
+            The report states that the team verified
+            the experimental outputs, methodology,
+            and citations against the executed code
+            and course requirements.
+        </p>
+
+        <h3>Course Outcome and ABET Alignment</h3>
+
+        <div class="project-tags">
+
+            <span>CO1 — AI Techniques</span>
+
+            <span>SO1 — Engineering Problem Solving</span>
+
+            <span>SO6 — Experimentation</span>
+
+        </div>
+
+        <p>
+            This project supports CO1 and SO1 through
+            the application and comparison of local
+            search algorithms on different artificial
+            intelligence problems.
+        </p>
+
+        <p>
+            The experimental methodology and analysis
+            of success rates, objective evaluations,
+            and execution times also provide evidence
+            relevant to SO6.
+        </p>
+
+        <h3>Video Presentation</h3>
+
+        <a class="project-button"
+           href="https://www.youtube.com/watch?v=2cMYkpN5LxQ"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <i data-lucide="youtube"></i>
+
+            Watch Presentation
+
+        </a>
+
+        <h3>References</h3>
+
+        <ul class="project-list">
+
+            <li>
+                Team D, Experimental Evaluation of
+                Local Search Algorithms for the
+                8-Puzzle and 8-Queens Problems,
+                November 17, 2026.
+            </li>
+
+            <li>
+                Russell, S. and Norvig, P.
+                Artificial Intelligence:
+                A Modern Approach, 4th Edition,
+                2021.
+            </li>
+
+            <li>
+                <a href="https://github.com/aimacode/aima-python"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    AIMA Python Repository
+                </a>
+            </li>
+
+        </ul>
+
+        <button class="project-close"
+                type="button"
+                onclick="toggleLocalProject()">
+
+            Close Project
+
+        </button>
+
+    </div>
+
+</div>
+
+<script>
+
+    function toggleLocalProject() {
+
+        const project =
+            document.getElementById("local-project");
+
+        const button =
+            document.getElementById("local-button");
+
+        const opening = project.hidden;
+
+        project.hidden = !opening;
+
+        button.setAttribute("aria-expanded", opening);
+
+        if (opening) {
+
+            button.textContent = "Hide Project −";
+
+            updateLocalChart();
+
+            project.scrollIntoView({
+                block: "start"
+            });
+
+        } else {
+
+            button.textContent = "View Project +";
+
+            button.focus();
+
+        }
+
+    }
+
+
+    function updateLocalChart() {
+
+        const problem =
+            document.getElementById("local-problem").value;
+
+        const metric =
+            document.getElementById("local-metric").value;
+
+        const experimentalData = {
+
+            queens: {
+
+                success: [10, 10.5, 93.5, 58.5],
+
+                effort: [242.15, 307.99, 4940.45, 3000],
+
+                time: [1.037, 1.287, 21.113, 66.852]
+
+            },
+
+            puzzle: {
+
+                success: [33, 32, 49.5, 7],
+
+                effort: [22.74, 219.67, 493.705, 3000],
+
+                time: [0.091, 0.575, 1.695, 14.287]
+
+            }
+
+        };
+
+        const algorithms = [
+
+            "Steepest-Ascent",
+
+            "First-Choice",
+
+            problem === "puzzle"
+                ? "Fixed-Start Restart"
+                : "Random-Restart",
+
+            "Simulated Annealing"
+
+        ];
+
+        const values = experimentalData[problem][metric];
+
+        const maximum = metric === "success"
+            ? 100
+            : Math.max(...values);
+
+        const unit = metric === "success"
+            ? "%"
+            : metric === "time"
+                ? " ms"
+                : "";
+
+        let chartHTML = "";
+
+        values.forEach((value, index) => {
+
+            const width = value / maximum * 100;
+
+            const barClass = index === 2
+                ? "bar-primary"
+                : "bar-secondary";
+
+            chartHTML += `
+
+                <div class="bar-label">
+
+                    <span>${algorithms[index]}</span>
+
+                    <strong>
+                        ${value.toLocaleString("en-US", {
+                            maximumFractionDigits: 3
+                        })}${unit}
+                    </strong>
+
+                </div>
+
+                <div class="bar-track">
+
+                    <div class="${barClass}"
+                         style="width: ${width}%;">
+
+                    </div>
+
+                </div>
+
+            `;
+
+        });
+
+        document.getElementById(
+            "local-chart-results"
+        ).innerHTML = chartHTML;
+
+        let note = metric === "success"
+
+            ? "Higher success rates indicate more consistent goal attainment."
+
+            : "Lower values indicate less computational effort or execution time, but do not necessarily indicate greater success.";
+
+        if (problem === "puzzle") {
+
+            note += " The restart variant uses a fixed initial board.";
+
+        }
+
+        document.getElementById(
+            "local-chart-note"
+        ).textContent = note;
+
+    }
+
+</script>
 
 <!-- SEARCH ALGORITHMS PROJECT DETAILS -->
 
