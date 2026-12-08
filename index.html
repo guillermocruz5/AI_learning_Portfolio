@@ -326,23 +326,32 @@
 
         <!-- ASSIGNMENT 4 -->
 
-        <div class="project-card">
+  
+<!-- ASSIGNMENT 4 -->
 
-            <span class="project-number">Assignment 04</span>
+<div class="project-card">
 
-            <i data-lucide="gamepad-2"></i>
+    <span class="project-number">Assignment 04</span>
 
-            <h3>Adversarial AI in Games</h3>
+    <i data-lucide="gamepad-2"></i>
 
-            <p>Game Intelligence</p>
+    <h3>Adversarial AI in Games</h3>
 
-            <span class="project-pending">
-                Coming soon
-            </span>
+    <p>Briscas — Monte Carlo Simulation</p>
 
-        </div>
+    <button class="project-button"
+            id="briscas-button"
+            aria-controls="briscas-project"
+            aria-expanded="false"
+            type="button"
+            onclick="toggleBriscasProject()">
 
-    </div>
+        View Project +
+
+    </button>
+
+</div>
+
 
     <!-- PYTHON VS NUMPY PROJECT DETAILS -->
 
@@ -642,6 +651,709 @@
         </div>
 
     </div>
+
+        
+<!-- BRISCAS PROJECT DETAILS -->
+
+<div class="project-panel" id="briscas-project" hidden>
+
+    <div class="project-header">
+
+        <span>PROGRAMMING ASSIGNMENT 04 | TEAM D</span>
+
+        <h3>Playing Briscas with Monte Carlo Simulation</h3>
+
+        <p>Adversarial AI and Decision-Making Under Uncertainty</p>
+
+        <p>November 20, 2026</p>
+
+    </div>
+
+    <div class="project-content">
+
+        <h3>Project Objective</h3>
+
+        <p>
+            The objective of this assignment was to develop
+            a functional two-player Briscas game in Python
+            and evaluate different artificial intelligence
+            strategies in a competitive environment.
+        </p>
+
+        <p>
+            Briscas is a partially observable game because
+            players cannot see their opponent's cards.
+            This makes it an interesting application of
+            artificial intelligence and decision-making
+            under uncertainty.
+        </p>
+
+        <h3>Key Results</h3>
+
+        <div class="metrics-grid">
+
+            <div class="metric-card">
+                <i data-lucide="gamepad-2"></i>
+                <strong>500</strong>
+                <span>Recorded Automated Games</span>
+            </div>
+
+            <div class="metric-card">
+                <i data-lucide="target"></i>
+                <strong>82.5%</strong>
+                <span>Monte Carlo vs. Random</span>
+            </div>
+
+            <div class="metric-card">
+                <i data-lucide="brain"></i>
+                <strong>61.5%</strong>
+                <span>Monte Carlo vs. Heuristic</span>
+            </div>
+
+        </div>
+
+        <h3>Game Environment</h3>
+
+        <div class="metrics-grid">
+
+            <div class="metric-card">
+                <strong>40</strong>
+                <span>Spanish Playing Cards</span>
+            </div>
+
+            <div class="metric-card">
+                <strong>20</strong>
+                <span>Tricks per Game</span>
+            </div>
+
+            <div class="metric-card">
+                <strong>120</strong>
+                <span>Total Points</span>
+            </div>
+
+        </div>
+
+        <p>
+            The game uses a traditional Spanish deck
+            containing four suits: oros, copas,
+            espadas, and bastos.
+        </p>
+
+        <p>
+            Each player begins with three cards.
+            The exposed trump card determines the
+            trump suit for the entire game.
+        </p>
+
+        <p>
+            Players compete to capture valuable cards
+            and maximize their final score. A game
+            distributes 120 points, and a score of
+            60-60 represents a draw.
+        </p>
+
+        <div class="project-chart">
+
+            <h3>Illustrative Game Environment</h3>
+
+            <svg viewBox="0 0 320 205"
+                 width="100%"
+                 role="img"
+                 aria-label="Briscas game with visible and hidden cards">
+
+                <rect x="1" y="1"
+                      width="318" height="203"
+                      rx="12" fill="#174b30"/>
+
+                <g fill="#527e62" stroke="#d5dfd2">
+                    <rect x="119" y="25"
+                          width="25" height="36" rx="3"/>
+                    <rect x="148" y="25"
+                          width="25" height="36" rx="3"/>
+                    <rect x="177" y="25"
+                          width="25" height="36" rx="3"/>
+                </g>
+
+                <g fill="white"
+                   font-size="14"
+                   text-anchor="middle">
+
+                    <text x="131.5" y="49">?</text>
+                    <text x="160.5" y="49">?</text>
+                    <text x="189.5" y="49">?</text>
+
+                </g>
+
+                <text x="160" y="17"
+                      text-anchor="middle"
+                      font-size="10" fill="white">
+                    OPPONENT - HIDDEN CARDS
+                </text>
+
+                <rect x="30" y="81"
+                      width="36" height="52"
+                      rx="4" fill="#fffefa"/>
+
+                <text x="48" y="101"
+                      text-anchor="middle"
+                      font-size="12" fill="#174b30">3</text>
+
+                <circle cx="48" cy="117" r="9"
+                        fill="#d7ac4b"/>
+
+                <text x="48" y="146"
+                      text-anchor="middle"
+                      font-size="10" fill="white">Trump</text>
+
+                <rect x="133" y="85"
+                      width="48" height="32"
+                      rx="4" fill="none"
+                      stroke="#91b69b"
+                      stroke-dasharray="4 3"/>
+
+                <text x="157" y="105"
+                      text-anchor="middle"
+                      font-size="9" fill="white">Trick</text>
+
+                <g fill="#fffefa">
+                    <rect x="97" y="139"
+                          width="37" height="46" rx="4"/>
+                    <rect x="142" y="139"
+                          width="37" height="46" rx="4"/>
+                    <rect x="187" y="139"
+                          width="37" height="46" rx="4"/>
+                </g>
+
+                <g fill="#174b30"
+                   font-size="13"
+                   text-anchor="middle">
+
+                    <text x="115.5" y="155">A</text>
+                    <text x="160.5" y="155">2</text>
+                    <text x="205.5" y="155">4</text>
+
+                </g>
+
+                <g fill="#52705a"
+                   font-size="8"
+                   text-anchor="middle">
+
+                    <text x="115.5" y="174">Espadas</text>
+                    <text x="160.5" y="174">Oros</text>
+                    <text x="205.5" y="174">Copas</text>
+
+                </g>
+
+                <text x="160" y="197"
+                      text-anchor="middle"
+                      font-size="10" fill="white">
+                    MONTE CARLO AGENT
+                </text>
+
+                <text x="266" y="94"
+                      text-anchor="middle"
+                      font-size="10" fill="white">
+                    12 simulations
+                </text>
+
+                <text x="266" y="107"
+                      text-anchor="middle"
+                      font-size="10" fill="white">
+                    per legal card
+                </text>
+
+            </svg>
+
+            <small>
+                Illustrative representation of partial
+                observability in Briscas.
+            </small>
+
+        </div>
+
+        <h3>Card Values</h3>
+
+        <ul class="project-list">
+
+            <li><strong>Ace:</strong> 11 points</li>
+            <li><strong>Three:</strong> 10 points</li>
+            <li><strong>King:</strong> 4 points</li>
+            <li><strong>Knight:</strong> 3 points</li>
+            <li><strong>Jack:</strong> 2 points</li>
+            <li><strong>Remaining cards:</strong> 0 points</li>
+
+        </ul>
+
+        <p>
+            Card strength and point value are treated
+            separately because a card can win a trick
+            without contributing points.
+        </p>
+
+        <h3>Artificial Intelligence Agents</h3>
+
+        <div class="metric-card">
+
+            <i data-lucide="shuffle"></i>
+
+            <h3>Random Agent</h3>
+
+            <p>
+                Uses AIMA's random player to select
+                a legal card without considering
+                future rewards or strategic value.
+            </p>
+
+        </div>
+
+        <div class="metric-card">
+
+            <i data-lucide="lightbulb"></i>
+
+            <h3>Heuristic Agent</h3>
+
+            <p>
+                Attempts to capture valuable cards
+                using the lowest-point winning card.
+                Otherwise, it selects a card with
+                the lowest point value in its hand.
+            </p>
+
+        </div>
+
+        <div class="metric-card">
+
+            <i data-lucide="brain"></i>
+
+            <h3>Monte Carlo Agent</h3>
+
+            <p>
+                Samples possible hidden game states
+                and estimates the final score margin
+                associated with each legal move.
+            </p>
+
+        </div>
+
+        <h3>Monte Carlo Decision Process</h3>
+
+        <ol class="project-list">
+
+            <li>
+                Identify unseen cards using the
+                player's hand and observed history.
+            </li>
+
+            <li>
+                Generate possible opponent hands
+                and remaining deck configurations.
+            </li>
+
+            <li>
+                Simulate playing a candidate card.
+            </li>
+
+            <li>
+                Complete the simulated game using
+                heuristic strategies.
+            </li>
+
+            <li>
+                Calculate the difference between
+                the two final scores.
+            </li>
+
+            <li>
+                Repeat 12 simulations per legal card
+                and select the card with the highest
+                average score margin.
+            </li>
+
+        </ol>
+
+        <div class="metrics-grid">
+
+            <div class="metric-card">
+                <strong>12</strong>
+                <span>Simulations per Card</span>
+            </div>
+
+            <div class="metric-card">
+                <strong>3</strong>
+                <span>Maximum Legal Cards</span>
+            </div>
+
+            <div class="metric-card">
+                <strong>36</strong>
+                <span>Maximum Simulations per Decision</span>
+            </div>
+
+        </div>
+
+        <h3>Experimental Results</h3>
+
+        <p>
+            The following results were obtained from
+            the saved outputs of the available
+            project notebook.
+        </p>
+
+        <div class="project-chart">
+
+            <h3>Win Rate Comparison</h3>
+
+            <div class="bar-label">
+                <span>Heuristic vs. Random</span>
+                <strong>70%</strong>
+            </div>
+
+            <div class="bar-track">
+                <div class="bar-secondary"
+                     style="width: 70%;">
+                </div>
+            </div>
+
+            <div class="bar-label">
+                <span>Monte Carlo vs. Random</span>
+                <strong>82.5%</strong>
+            </div>
+
+            <div class="bar-track">
+                <div class="bar-primary"
+                     style="width: 82.5%;">
+                </div>
+            </div>
+
+            <div class="bar-label">
+                <span>Monte Carlo vs. Heuristic</span>
+                <strong>61.5%</strong>
+            </div>
+
+            <div class="bar-track">
+                <div class="bar-secondary"
+                     style="width: 61.5%;">
+                </div>
+            </div>
+
+            <small>
+                Win rates include draws in the total
+                number of games.
+            </small>
+
+        </div>
+
+        <div class="project-chart">
+
+            <h3>Average Point Margin</h3>
+
+            <div class="bar-label">
+                <span>Heuristic vs. Random</span>
+                <strong>+18.7</strong>
+            </div>
+
+            <div class="bar-track">
+                <div class="bar-secondary"
+                     style="width: 55.16%;">
+                </div>
+            </div>
+
+            <div class="bar-label">
+                <span>Monte Carlo vs. Random</span>
+                <strong>+33.9</strong>
+            </div>
+
+            <div class="bar-track">
+                <div class="bar-primary"
+                     style="width: 100%;">
+                </div>
+            </div>
+
+            <div class="bar-label">
+                <span>Monte Carlo vs. Heuristic</span>
+                <strong>+9.3</strong>
+            </div>
+
+            <div class="bar-track">
+                <div class="bar-secondary"
+                     style="width: 27.43%;">
+                </div>
+            </div>
+
+            <small>
+                Mean final score difference,
+                calculated using the recorded results.
+            </small>
+
+        </div>
+
+        <h3>Recorded Match Results</h3>
+
+        <ul class="project-list">
+
+            <li>
+                Heuristic vs. Random:
+                70 wins, 29 losses and 1 draw
+                in 100 games.
+            </li>
+
+            <li>
+                Monte Carlo vs. Random:
+                165 wins, 34 losses and 1 draw
+                in 200 games.
+            </li>
+
+            <li>
+                Monte Carlo vs. Heuristic:
+                123 wins, 72 losses and 5 draws
+                in 200 games.
+            </li>
+
+        </ul>
+
+        <h3>Data Verification</h3>
+
+        <p>
+            The technical report presents different
+            win rates: 80% for Heuristic vs. Random,
+            80.5% for Monte Carlo vs. Random, and
+            67.5% for Monte Carlo vs. Heuristic.
+        </p>
+
+        <p>
+            The figures in this portfolio are based
+            on the saved executable-cell outputs
+            of the available notebook rather than
+            the report's summary tables.
+            The cause of the discrepancy has not
+            been independently established.
+        </p>
+
+        <h3>Human Interaction</h3>
+
+        <p>
+            The notebook also includes an interactive
+            mode that allows a human player to
+            compete against the AIMA random agent.
+        </p>
+
+        <p>
+            Players can select cards manually,
+            observe the trump suit, follow each
+            trick, and monitor the score.
+        </p>
+
+        <p>
+            This feature provides a demonstration
+            of the game mechanics, but it does not
+            establish Monte Carlo performance
+            against human players.
+        </p>
+
+        <h3>Results and Limitations</h3>
+
+        <p>
+            Monte Carlo won a majority of the recorded
+            games against both programmed opponents.
+            However, the heuristic agent presented
+            a greater challenge than random play.
+        </p>
+
+        <ul class="project-list">
+
+            <li>
+                A budget of 12 simulations per card
+                may miss important possible outcomes.
+            </li>
+
+            <li>
+                Simulated opponents use heuristic
+                strategies, which may not accurately
+                represent the actual opponent.
+            </li>
+
+            <li>
+                Randomly shuffled decks introduce
+                variation between experimental runs.
+            </li>
+
+            <li>
+                Performance against human players
+                remains unmeasured for Monte Carlo.
+            </li>
+
+        </ul>
+
+        <h3>Team Participation</h3>
+
+        <p>
+            This assignment was completed by Team D.
+            The game implementation, experimental
+            evaluation, and technical documentation
+            represent the collective work of the team.
+        </p>
+
+        <h3>Learning Reflection</h3>
+
+        <p>
+            This project illustrates how artificial
+            intelligence can make decisions in
+            environments where complete information
+            is unavailable.
+        </p>
+
+        <p>
+            Winning the current trick does not
+            necessarily produce the best final
+            outcome. Monte Carlo simulation provides
+            a practical way to evaluate the
+            potential long-term consequences of
+            different decisions.
+        </p>
+
+        <p>
+            The results also illustrate the importance
+            of testing intelligent agents against
+            opponents with different levels of
+            strategic behavior.
+        </p>
+
+        <h3>Future Improvements</h3>
+
+        <p>
+            Future experiments could compare different
+            simulation budgets, use identical card
+            deals across strategies, evaluate stronger
+            opponents, and improve the representation
+            of hidden game states.
+        </p>
+
+        <h3>Generative AI Usage</h3>
+
+        <p>
+            According to the project documentation,
+            generative AI was used to assist with
+            programming, debugging, and technical
+            documentation.
+        </p>
+
+        <p>
+            The notebook contains assertions to
+            verify that automated games complete
+            20 tricks and distribute exactly
+            120 points.
+        </p>
+
+        <h3>Course Outcome and ABET Alignment</h3>
+
+        <div class="project-tags">
+
+            <span>CO1 — AI Techniques</span>
+            <span>CO2 — AI Application Design</span>
+            <span>SO1 — Engineering Problem Solving</span>
+            <span>SO2 — Engineering Design</span>
+            <span>SO6 — Experimentation</span>
+
+        </div>
+
+        <p>
+            This project provides evidence relevant
+            to AI application design through the
+            development of a functional game
+            environment and an intelligent agent.
+        </p>
+
+        <p>
+            The comparison of alternative strategies
+            and experimental results also supports
+            engineering problem solving and
+            experimental analysis.
+        </p>
+
+        <h3>Video Presentation</h3>
+
+        <a class="project-button"
+           href="https://www.youtube.com/watch?v=1I4Cw2wJpns"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <i data-lucide="youtube"></i>
+
+            Watch Presentation
+
+        </a>
+
+        <h3>References</h3>
+
+        <ul class="project-list">
+
+            <li>
+                Team D, Playing Briscas with Monte
+                Carlo Simulation, November 20, 2026.
+            </li>
+
+            <li>
+                Russell, S. and Norvig, P.
+                Artificial Intelligence:
+                A Modern Approach, 4th Edition, 2021.
+            </li>
+
+            <li>
+                <a href="https://github.com/aimacode/aima-python"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    AIMA Python Repository
+                </a>
+            </li>
+
+        </ul>
+
+        <button class="project-close"
+                type="button"
+                onclick="toggleBriscasProject()">
+
+            Close Project
+
+        </button>
+
+    </div>
+
+</div>
+
+<script>
+
+    function toggleBriscasProject() {
+
+        const project =
+            document.getElementById("briscas-project");
+
+        const button =
+            document.getElementById("briscas-button");
+
+        const opening = project.hidden;
+
+        project.hidden = !opening;
+
+        button.setAttribute("aria-expanded", opening);
+
+        if (opening) {
+
+            button.textContent = "Hide Project −";
+
+            project.scrollIntoView({
+                block: "start"
+            });
+
+        } else {
+
+            button.textContent = "View Project +";
+
+            button.focus();
+
+        }
+
+    }
+
+</script>
 
 <!-- LOCAL SEARCH ALGORITHMS PROJECT DETAILS -->
 
