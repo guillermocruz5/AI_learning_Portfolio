@@ -230,28 +230,428 @@
     </div>
 
 </section>
-        <section id="projects">
-            <h2>Selected Technical Projects</h2>
 
-            <article>
-                <h3>Python vs. NumPy</h3>
-                <p>Performance analysis and numerical computing.</p>
-            </article>
+<section id="projects">
 
-            <article>
-                <h3>Search Algorithms</h3>
-                <p>Problem solving through search techniques.</p>
-            </article>
+    <h2>Programming Assignments</h2>
 
-            <article>
-                <h3>Exercise 4.4</h3>
-                <p>Project documentation coming soon.</p>
-            </article>
+    <p>
+        Technical projects, experimental results,
+        and practical applications of artificial intelligence.
+    </p>
 
-            <article>
-                <h3>Adversarial AI in Games</h3>
-                <p>Project documentation coming soon.</p>
-            </article>
+    <div class="project-grid">
+
+        <!-- ASSIGNMENT 1 -->
+
+        <div class="project-card">
+
+            <span class="project-number">Assignment 01</span>
+
+            <i data-lucide="chart-no-axes-combined"></i>
+
+            <h3>Python vs. NumPy</h3>
+
+            <p>Performance Analysis</p>
+
+            <button class="project-button"
+                    id="numpy-button"
+                    aria-controls="numpy-project"
+                    aria-expanded="false"
+                    type="button"
+                    onclick="toggleNumpyProject()">
+                View Project +
+            </button>
+
+        </div>
+
+        <!-- ASSIGNMENT 2 -->
+
+        <div class="project-card">
+
+            <span class="project-number">Assignment 02</span>
+
+            <i data-lucide="route"></i>
+
+            <h3>Search Algorithms</h3>
+
+            <p>Intelligent Problem Solving</p>
+
+            <span class="project-pending">
+                Coming soon
+            </span>
+
+        </div>
+
+        <!-- ASSIGNMENT 3 -->
+
+        <div class="project-card">
+
+            <span class="project-number">Assignment 03</span>
+
+            <i data-lucide="code"></i>
+
+            <h3>Exercise 4.4</h3>
+
+            <p>Programming Assignment</p>
+
+            <span class="project-pending">
+                Coming soon
+            </span>
+
+        </div>
+
+        <!-- ASSIGNMENT 4 -->
+
+        <div class="project-card">
+
+            <span class="project-number">Assignment 04</span>
+
+            <i data-lucide="gamepad-2"></i>
+
+            <h3>Adversarial AI in Games</h3>
+
+            <p>Game Intelligence</p>
+
+            <span class="project-pending">
+                Coming soon
+            </span>
+
+        </div>
+
+    </div>
+
+    <!-- PYTHON VS NUMPY PROJECT DETAILS -->
+
+    <div class="project-panel" id="numpy-project" hidden>
+
+        <div class="project-header">
+
+            <span>PROGRAMMING ASSIGNMENT 01 | TEAM D</span>
+
+            <h3>Is Python Really Slow? It Depends!</h3>
+
+            <p>Python vs. NumPy — Performance Analysis</p>
+
+        </div>
+
+        <div class="project-content">
+
+            <h3>Project Objective</h3>
+
+            <p>
+                The objective of this assignment was to
+                compare the computational performance of
+                standard Python and NumPy through vector
+                and matrix multiplication experiments.
+                Our team investigated how execution time
+                changed as the problem size increased.
+            </p>
+
+            <h3>Key Results</h3>
+
+            <div class="metrics-grid">
+
+                <div class="metric-card">
+                    <i data-lucide="zap"></i>
+                    <strong>42.33x</strong>
+                    <span>NumPy speedup</span>
+                    <small>1 million elements</small>
+                </div>
+
+                <div class="metric-card">
+                    <i data-lucide="timer"></i>
+                    <strong>2.71x</strong>
+                    <span>float32 speedup</span>
+                    <small>5 million elements</small>
+                </div>
+
+                <div class="metric-card">
+                    <i data-lucide="memory-stick"></i>
+                    <strong>50%</strong>
+                    <span>Less vector memory</span>
+                    <small>float32 vs. float64</small>
+                </div>
+
+            </div>
+
+            <!-- EXECUTION TIME GRAPH -->
+
+            <div class="project-chart">
+
+                <h3>Execution Time Comparison</h3>
+
+                <p>
+                    Element-wise vector multiplication:
+                    1,000,000 elements.
+                </p>
+
+                <div class="bar-label">
+                    <span>Standard Python</span>
+                    <strong>104.494 ms</strong>
+                </div>
+
+                <div class="bar-track">
+                    <div class="bar-secondary"
+                         style="width: 100%;">
+                    </div>
+                </div>
+
+                <div class="bar-label">
+                    <span>NumPy</span>
+                    <strong>2.468 ms</strong>
+                </div>
+
+                <div class="bar-track">
+                    <div class="bar-primary"
+                         style="width: 2.362%;">
+                    </div>
+                </div>
+
+                <small>Lower execution time is better.</small>
+
+            </div>
+
+            <!-- MEMORY GRAPH -->
+
+            <div class="project-chart">
+
+                <h3>Memory Consumption</h3>
+
+                <p>Vector size: 5,000,000 elements.</p>
+
+                <div class="bar-label">
+                    <span>float64</span>
+                    <strong>38.15 MiB</strong>
+                </div>
+
+                <div class="bar-track">
+                    <div class="bar-secondary"
+                         style="width: 100%;">
+                    </div>
+                </div>
+
+                <div class="bar-label">
+                    <span>float32</span>
+                    <strong>19.07 MiB</strong>
+                </div>
+
+                <div class="bar-track">
+                    <div class="bar-primary"
+                         style="width: 50%;">
+                    </div>
+                </div>
+
+                <small>
+                    Memory consumption per vector.
+                </small>
+
+            </div>
+
+            <h3>Experimental Methodology</h3>
+
+            <ul class="project-list">
+                <li>Vector and matrix multiplication.</li>
+                <li>Standard Python loops and NumPy operations.</li>
+                <li>Execution time measured using time.perf_counter().</li>
+                <li>Fixed random seed for reproducibility.</li>
+                <li>Warm-up runs and repeated measurements.</li>
+                <li>Median execution times used for comparison.</li>
+                <li>Numerical verification using np.allclose().</li>
+            </ul>
+
+            <h3>Results and Limitations</h3>
+
+            <p>
+                NumPy generally provided better performance
+                for large numerical operations. However,
+                for small vectors, the performance difference
+                was negligible.
+            </p>
+
+            <p>
+                The additional investigation showed that
+                float32 required less memory and achieved
+                faster execution times than float64 in
+                the tested vector multiplication experiments.
+            </p>
+
+            <p>
+                Execution times may vary depending on
+                the computing environment, processor
+                characteristics, memory access patterns,
+                and measurement variability.
+            </p>
+
+            <h3>My Individual Contribution</h3>
+
+            <p>
+                Although all team members collaborated
+                on different parts of the assignment,
+                my main contributions included implementing
+                matrix multiplication, creating some of
+                the graphs used to visualize the experimental
+                results, and writing a significant portion
+                of the technical report.
+            </p>
+
+            <p>
+                The most interesting part of this assignment
+                for me was comparing the graphs and observing
+                how the performance of standard Python and
+                NumPy changed as the problem size increased.
+            </p>
+
+            <h3>Personal Reflection</h3>
+
+            <p>
+                One of the most important takeaways from
+                this assignment was understanding that the
+                performance of a program depends not only
+                on the programming language but also on
+                how the operations are implemented.
+            </p>
+
+            <p>
+                Comparing the experimental graphs helped
+                me understand the advantages of using
+                optimized libraries such as NumPy,
+                especially when working with large
+                amounts of numerical data.
+            </p>
+
+            <p>
+                This assignment also highlighted the
+                importance of conducting experiments and
+                analyzing actual results instead of making
+                assumptions about computational performance.
+                In future projects, I would consider
+                execution time, memory consumption,
+                and numerical accuracy when selecting
+                an implementation.
+            </p>
+
+            <h3>Generative AI Usage and Verification</h3>
+
+            <p>
+                Our team used generative AI to explore
+                possible explanations for computational
+                performance differences.
+            </p>
+
+            <p>
+                One AI-generated suggestion was that
+                float32 could provide better performance
+                because of its lower memory requirements.
+                Rather than accepting this claim directly,
+                we conducted additional experiments
+                comparing execution time and memory usage.
+            </p>
+
+            <p>
+                The experimental results supported this
+                explanation under the tested conditions,
+                although other hardware and software
+                factors may also influence performance.
+            </p>
+
+            <h3>ABET Alignment</h3>
+
+            <div class="project-tags">
+                <span>SO5 — Teamwork</span>
+                <span>SO6 — Experimentation</span>
+                <span>SO7 — Learning</span>
+            </div>
+
+            <p>
+                This assignment provides evidence of
+                collaborative problem solving, experimental
+                design, data analysis, and the evaluation
+                of new technical knowledge.
+            </p>
+
+            <h3>Video Presentation</h3>
+
+            <p>
+                Team D's presentation of the methodology,
+                experimental results, and conclusions.
+            </p>
+
+            <a class="project-button"
+               href="https://youtu.be/Vd0EZgUlnRI"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <i data-lucide="youtube"></i>
+
+                Watch Presentation
+
+            </a>
+
+            <h3>References</h3>
+
+            <ul class="project-list">
+                <li>
+                    <a href="https://pythonspeed.com/articles/numpy-is-slow/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        When NumPy is too slow
+                    </a>
+                    — I. Turner-Trauring, 2023.
+                </li>
+
+                <li>
+                    <a href="https://thenewstack.io/why-python-is-so-slow-and-what-is-being-done-about-it/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Why Python Is So Slow
+                    </a>
+                    — J. Jackson, 2024.
+                </li>
+            </ul>
+
+            <button class="project-close"
+                    type="button"
+                    onclick="toggleNumpyProject()">
+                Close Project
+            </button>
+
+        </div>
+
+    </div>
+
+    <script>
+        function toggleNumpyProject() {
+
+            const project =
+                document.getElementById("numpy-project");
+
+            const button =
+                document.getElementById("numpy-button");
+
+            const opening = project.hidden;
+
+            project.hidden = !opening;
+
+            button.setAttribute("aria-expanded", opening);
+
+            if (opening) {
+
+                button.textContent = "Hide Project −";
+
+                project.scrollIntoView({
+                    block: "start"
+                });
+
+            } else {
+
+                button.textContent = "View Project +";
+
+                button.focus();
+
+            }
+        }
+    </script>
 
         </section>
 
