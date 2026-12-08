@@ -253,3 +253,86 @@ footer {
         transition: none !important;
     }
 }
+
+/* ABOUT ME - PROFILE CARDS */
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.profile-card {
+    background-color: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 22px;
+
+    transition: transform 0.25s,
+                box-shadow 0.25s,
+                border-color 0.25s;
+}
+
+.profile-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+    box-shadow: 0 5px 15px #174b3015;
+}
+
+/* Profile icons */
+
+.profile-card svg {
+    width: 30px;
+    height: 30px;
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+/* Card labels */
+
+.profile-card span {
+    display: block;
+    color: var(--muted);
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+}
+
+/* Card titles */
+
+.profile-card h3 {
+    color: var(--primary);
+    font-size: 19px;
+    line-height: 1.4;
+    margin-bottom: 8px;
+}
+
+/* Card descriptions */
+
+.profile-card p {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 0;
+}
+
+/* About Me subtitles */
+
+.about-subtitle {
+    color: var(--primary);
+    font-size: 21px;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+/* Mobile profile layout */
+
+@media (max-width: 600px) {
+    .profile-grid {
+        grid-template-columns: 1fr;
+    }
+}
