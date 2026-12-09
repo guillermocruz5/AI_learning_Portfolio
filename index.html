@@ -22,6 +22,7 @@
         <a href="#about">About Me</a>
         <a href="#journey">Learning Journey</a>
         <a href="#exams">Exams</a>
+        <a href="#quizzes">Quizzes</a>
         <a href="#projects">Programming Assignments</a>
         <a href="#critical">Critical Thinking</a>
         <a href="#genai">Generative AI</a>
@@ -229,6 +230,558 @@
         </div>
 
     </div>
+
+</section>
+
+<!-- QUIZ PERFORMANCE SECTION -->
+
+<section id="quizzes">
+
+    <h2>Quizzes</h2>
+
+    <p>
+        Continuous assessment of my understanding
+        of artificial intelligence concepts
+        throughout the semester.
+    </p>
+
+    <div class="project-card">
+
+        <i data-lucide="clipboard-check"></i>
+
+        <h3>Quiz Performance</h3>
+
+        <p>Continuous Academic Assessment</p>
+
+        <div class="metrics-grid"
+             style="width: 100%;">
+
+            <div class="metric-card">
+
+                <strong id="quiz-completed">—</strong>
+
+                <span>Graded Quizzes</span>
+
+            </div>
+
+            <div class="metric-card">
+
+                <strong id="quiz-average">—</strong>
+
+                <span>Average Score</span>
+
+            </div>
+
+            <div class="metric-card">
+
+                <strong id="quiz-pending">—</strong>
+
+                <span>Pending</span>
+
+            </div>
+
+        </div>
+
+        <div style="width: 100%;">
+
+            <div class="bar-label">
+
+                <span>Quiz Progress</span>
+
+                <strong id="quiz-progress-label">—</strong>
+
+            </div>
+
+            <div class="bar-track">
+
+                <div class="bar-primary"
+                     id="quiz-progress-bar"
+                     style="width: 0%;">
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <button class="project-button"
+                id="quiz-button"
+                aria-controls="quiz-panel"
+                aria-expanded="false"
+                type="button"
+                onclick="toggleQuizPerformance()">
+
+            View Performance +
+
+        </button>
+
+    </div>
+
+
+    <!-- QUIZ PERFORMANCE DETAILS -->
+
+    <div class="project-panel"
+         id="quiz-panel"
+         hidden>
+
+        <div class="project-header">
+
+            <span>CONTINUOUS ACADEMIC ASSESSMENT</span>
+
+            <h3>Quiz Performance</h3>
+
+            <p>
+                ICOM 5015 — Artificial Intelligence
+            </p>
+
+            <p>Fall 2026</p>
+
+        </div>
+
+        <div class="project-content">
+
+            <h3>Academic Progress</h3>
+
+            <p>
+                Throughout the semester, quizzes
+                have provided a way to evaluate
+                my understanding of theoretical
+                concepts and reinforce the material
+                discussed in class.
+            </p>
+
+            <div class="project-chart">
+
+                <h3>Quiz Completion Overview</h3>
+
+                <div style="
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    flex-wrap: wrap;
+                    gap: 30px;
+                    padding: 20px;">
+
+                    <div id="quiz-donut"
+                         style="
+                         width: 180px;
+                         height: 180px;
+                         border-radius: 50%;
+                         background: #d5dfd2;
+                         display: grid;
+                         place-items: center;">
+
+                        <div style="
+                            width: 145px;
+                            height: 145px;
+                            border-radius: 50%;
+                            background: #fffefa;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            flex-direction: column;">
+
+                            <strong id="quiz-donut-label"
+                                    style="
+                                    font-size: 32px;
+                                    color: #174b30;">
+
+                                —
+
+                            </strong>
+
+                            <small>Graded</small>
+
+                        </div>
+
+                    </div>
+
+                    <div>
+
+                        <p>
+                            <strong style="color: #174b30;">
+                                ●
+                            </strong>
+
+                            Graded:
+
+                            <strong id="quiz-legend-completed">
+                                —
+                            </strong>
+                        </p>
+
+                        <p>
+                            <strong style="color: #a8b5a5;">
+                                ●
+                            </strong>
+
+                            Pending:
+
+                            <strong id="quiz-legend-pending">
+                                —
+                            </strong>
+                        </p>
+
+                        <p>
+                            Total Quizzes:
+
+                            <strong id="quiz-legend-total">
+                                —
+                            </strong>
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="project-chart">
+
+                <h3>Current Quiz Average</h3>
+
+                <div class="metric-card">
+
+                    <i data-lucide="chart-line"></i>
+
+                    <strong id="quiz-average-detail">
+                        —
+                    </strong>
+
+                    <span>Average of Graded Quizzes</span>
+
+                </div>
+
+                <div class="bar-track"
+                     style="margin-top: 20px;">
+
+                    <div class="bar-primary"
+                         id="quiz-average-bar"
+                         style="width: 0%;">
+
+                    </div>
+
+                </div>
+
+                <p id="quiz-average-note">
+
+                    Calculated using available grades.
+
+                </p>
+
+            </div>
+
+            <h3>Topics Covered</h3>
+
+            <div class="project-tags">
+
+                <span>AI Fundamentals</span>
+
+                <span>Critical Thinking</span>
+
+                <span>Intelligent Agents</span>
+
+                <span>Agent Environments</span>
+
+                <span>Large Language Models</span>
+
+                <span>Prompt Engineering</span>
+
+                <span>Uninformed Search</span>
+
+                <span>Informed Search</span>
+
+                <span>Hill Climbing</span>
+
+                <span>Simulated Annealing</span>
+
+                <span>Local Beam Search</span>
+
+                <span>Genetic Algorithms</span>
+
+                <span>Adversarial Search</span>
+
+                <span>Alpha-Beta Pruning</span>
+
+                <span>Constraint Satisfaction</span>
+
+                <span>Technical Writing</span>
+
+            </div>
+
+            <h3>Pending Assessments</h3>
+
+            <ul class="project-list"
+                id="quiz-pending-list">
+            </ul>
+
+            <h3>Personal Reflection</h3>
+
+            <p>
+                The quizzes helped me evaluate
+                my understanding of artificial
+                intelligence concepts, reinforce
+                theoretical knowledge, and identify
+                topics that require additional study.
+            </p>
+
+            <p>
+                My results also identified opportunities
+                for improvement in topics such as
+                simulated annealing, local beam search,
+                and large language models.
+            </p>
+
+            <p>
+                These assessments provide a useful
+                record of my academic development
+                and help guide my preparation for
+                future evaluations.
+            </p>
+
+            <h3>Assessment Status</h3>
+
+            <p id="quiz-status">
+
+                Assessment in progress.
+
+            </p>
+
+            <button class="project-close"
+                    type="button"
+                    onclick="toggleQuizPerformance()">
+
+                Close Performance
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- QUIZ DASHBOARD SCRIPT -->
+
+    <script>
+
+        // ===================================
+        // UPDATE QUIZ INFORMATION HERE
+        // ===================================
+
+        const quizData = {
+
+            graded: 23,
+
+            total: 25,
+
+            scoreSum: 2165.55,
+
+            pending: [
+                "Consistency in CSP",
+                "Reading Comprehension of GenAI Use"
+            ]
+
+        };
+
+
+        // ===================================
+        // AUTOMATIC DASHBOARD CALCULATIONS
+        // ===================================
+
+        function updateQuizDashboard() {
+
+            const completed = quizData.graded;
+
+            const total = quizData.total;
+
+            const pending = total - completed;
+
+            const average = completed > 0
+                ? quizData.scoreSum / completed
+                : 0;
+
+            const progress = total > 0
+                ? completed / total * 100
+                : 0;
+
+            const averageText =
+                completed > 0
+                    ? average.toFixed(2) + "%"
+                    : "—";
+
+            const progressText =
+                progress.toFixed(0) + "%";
+
+
+            document.getElementById(
+                "quiz-completed"
+            ).textContent = completed + "/" + total;
+
+            document.getElementById(
+                "quiz-average"
+            ).textContent = averageText;
+
+            document.getElementById(
+                "quiz-pending"
+            ).textContent = pending;
+
+            document.getElementById(
+                "quiz-progress-label"
+            ).textContent = progressText;
+
+            document.getElementById(
+                "quiz-progress-bar"
+            ).style.width = progress + "%";
+
+
+            // UPDATE DONUT CHART
+
+            document.getElementById(
+                "quiz-donut"
+            ).style.background =
+                "conic-gradient(" +
+                "#174b30 0% " + progress + "%, " +
+                "#d5dfd2 " + progress + "% 100%)";
+
+            document.getElementById(
+                "quiz-donut-label"
+            ).textContent = progressText;
+
+            document.getElementById(
+                "quiz-legend-completed"
+            ).textContent = completed;
+
+            document.getElementById(
+                "quiz-legend-pending"
+            ).textContent = pending;
+
+            document.getElementById(
+                "quiz-legend-total"
+            ).textContent = total;
+
+
+            // UPDATE AVERAGE
+
+            document.getElementById(
+                "quiz-average-detail"
+            ).textContent = averageText;
+
+            document.getElementById(
+                "quiz-average-bar"
+            ).style.width = average + "%";
+
+            document.getElementById(
+                "quiz-average-note"
+            ).textContent =
+                "Simple average based on " +
+                completed +
+                " graded quizzes. Pending quizzes " +
+                "are excluded from this calculation.";
+
+
+            // UPDATE PENDING QUIZZES
+
+            const pendingList =
+                document.getElementById(
+                    "quiz-pending-list"
+                );
+
+            pendingList.innerHTML = "";
+
+            quizData.pending.forEach(function(name) {
+
+                const item =
+                    document.createElement("li");
+
+                item.textContent = name + " — Pending";
+
+                pendingList.appendChild(item);
+
+            });
+
+            const unnamedPending =
+                pending - quizData.pending.length;
+
+            if (unnamedPending > 0) {
+
+                const item =
+                    document.createElement("li");
+
+                item.textContent =
+                    unnamedPending +
+                    " additional pending assessments.";
+
+                pendingList.appendChild(item);
+
+            }
+
+            if (pending === 0) {
+
+                const item =
+                    document.createElement("li");
+
+                item.textContent =
+                    "All recorded quizzes have been graded.";
+
+                pendingList.appendChild(item);
+
+            }
+
+
+            // UPDATE ASSESSMENT STATUS
+
+            document.getElementById(
+                "quiz-status"
+            ).textContent = pending === 0
+
+                ? "All recorded quiz assessments are graded."
+
+                : "Assessment in progress. " +
+                  "This dashboard will be updated " +
+                  "as additional grades become available.";
+
+        }
+
+
+        // OPEN AND CLOSE DASHBOARD
+
+        function toggleQuizPerformance() {
+
+            const panel =
+                document.getElementById("quiz-panel");
+
+            const button =
+                document.getElementById("quiz-button");
+
+            const opening = panel.hidden;
+
+            panel.hidden = !opening;
+
+            button.setAttribute(
+                "aria-expanded", opening
+            );
+
+            if (opening) {
+
+                button.textContent = "Hide Performance −";
+
+                panel.scrollIntoView({
+                    block: "start"
+                });
+
+            } else {
+
+                button.textContent = "View Performance +";
+
+                button.focus();
+
+            }
+
+        }
+
+        updateQuizDashboard();
+
+    </script>
 
 </section>
 
