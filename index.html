@@ -1138,7 +1138,505 @@
 
 </div>
 
+<!-- ASSIGNMENT 5 -->
+
+<div class="project-card">
+
+    <span class="project-number">Assignment 05</span>
+
+    <i data-lucide="grid-3x3"></i>
+
+    <h3>Constraint Satisfaction Problems</h3>
+
+    <p>Zebra Puzzle — CSP Modeling</p>
+
+    <button class="project-button"
+            id="zebra-button"
+            aria-controls="zebra-project"
+            aria-expanded="false"
+            type="button"
+            onclick="toggleZebraProject()">
+
+        View Project +
+
+    </button>
+
 </div>
+
+</div>
+    
+<!-- ZEBRA PUZZLE PROJECT DETAILS -->
+
+<div class="project-panel" id="zebra-project" hidden>
+
+    <div class="project-header">
+
+        <span>PROGRAMMING ASSIGNMENT 05</span>
+
+        <h3>Solving the Zebra Puzzle</h3>
+
+        <p>Constraint Satisfaction Problems (CSP)</p>
+
+    </div>
+
+    <div class="project-content">
+
+        <h3>Project Objective</h3>
+
+        <p>
+            The objective of this assignment was to
+            formulate and solve the Zebra Puzzle as
+            a constraint satisfaction problem using
+            Python, without hardcoding the solution.
+        </p>
+
+        <p>
+            The assignment also explored alternative
+            problem representations and their
+            implications for computational search.
+        </p>
+
+        <div class="metrics-grid">
+
+            <div class="metric-card">
+                <i data-lucide="grid-3x3"></i>
+                <strong>25</strong>
+                <span>Variables</span>
+            </div>
+
+            <div class="metric-card">
+                <i data-lucide="network"></i>
+                <strong>62</strong>
+                <span>Binary Constraints</span>
+            </div>
+
+            <div class="metric-card">
+                <i data-lucide="check-circle"></i>
+                <strong>1</strong>
+                <span>Unique Solution</span>
+            </div>
+
+        </div>
+
+        <h3>Problem Formulation</h3>
+
+        <p>
+            A constraint satisfaction problem consists
+            of variables, domains, and constraints.
+            Each attribute in the Zebra Puzzle is
+            represented by a variable whose value
+            identifies a house position from 1 to 5.
+        </p>
+
+        <div class="project-chart">
+
+            <h3>Conceptual Problem Environment</h3>
+
+            <div style="display: grid;
+                        grid-template-columns: repeat(5, 1fr);
+                        gap: 6px;
+                        text-align: center;
+                        padding: 20px 0;">
+
+                <div>
+                    <i data-lucide="house"
+                       style="width: 32px; height: 32px;"></i>
+                    <p>1</p>
+                </div>
+
+                <div>
+                    <i data-lucide="house"
+                       style="width: 32px; height: 32px;"></i>
+                    <p>2</p>
+                </div>
+
+                <div>
+                    <i data-lucide="house"
+                       style="width: 32px; height: 32px;"></i>
+                    <p>3</p>
+                </div>
+
+                <div>
+                    <i data-lucide="house"
+                       style="width: 32px; height: 32px;"></i>
+                    <p>4</p>
+                </div>
+
+                <div>
+                    <i data-lucide="house"
+                       style="width: 32px; height: 32px;"></i>
+                    <p>5</p>
+                </div>
+
+            </div>
+
+            <div class="project-tags">
+                <span>Colors</span>
+                <span>Nationalities</span>
+                <span>Candies</span>
+                <span>Beverages</span>
+                <span>Pets</span>
+            </div>
+
+            <p>
+                Five houses, five attribute categories,
+                and a set of logical relationships.
+            </p>
+
+        </div>
+
+        <h3>Constraint Modeling</h3>
+
+        <ul class="project-list">
+
+            <li>25 variables with initial domains
+                containing five possible positions.</li>
+
+            <li>14 logical clues.</li>
+
+            <li>Two unary constraints applied
+                directly to variable domains.</li>
+
+            <li>12 binary constraints derived
+                from the remaining clues.</li>
+
+            <li>50 pairwise inequalities implementing
+                five AllDifferent constraints.</li>
+
+        </ul>
+
+        <h3>Search Algorithm</h3>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+
+                <i data-lucide="git-branch"></i>
+
+                <h3>Backtracking</h3>
+
+                <p>
+                    Explores possible assignments and
+                    returns to previous decisions when
+                    constraints prevent further progress.
+                </p>
+
+            </div>
+
+            <div class="project-card">
+
+                <i data-lucide="list-filter"></i>
+
+                <h3>MRV Heuristic</h3>
+
+                <p>
+                    Minimum Remaining Values selects
+                    the unassigned variable with the
+                    fewest available values.
+                </p>
+
+            </div>
+
+            <div class="project-card">
+
+                <i data-lucide="filter"></i>
+
+                <h3>Forward Checking</h3>
+
+                <p>
+                    Removes incompatible values from
+                    neighboring domains and rejects
+                    branches with empty domains.
+                </p>
+
+            </div>
+
+            <div class="project-card">
+
+                <i data-lucide="check-circle"></i>
+
+                <h3>Uniqueness Verification</h3>
+
+                <p>
+                    Continues searching after finding
+                    a solution to determine whether
+                    additional solutions exist.
+                </p>
+
+            </div>
+
+        </div>
+
+        <h3>Experimental Results</h3>
+
+        <div class="project-chart">
+
+            <h3>Search Statistics</h3>
+
+            <div class="bar-label">
+                <span>Recursive Calls</span>
+                <strong>75</strong>
+            </div>
+
+            <div class="bar-track">
+                <div class="bar-secondary"
+                     style="width: 75.76%;"></div>
+            </div>
+
+            <div class="bar-label">
+                <span>Assignments Tried</span>
+                <strong>99</strong>
+            </div>
+
+            <div class="bar-track">
+                <div class="bar-primary"
+                     style="width: 100%;"></div>
+            </div>
+
+            <div class="bar-label">
+                <span>Pruned Branches</span>
+                <strong>25</strong>
+            </div>
+
+            <div class="bar-track">
+                <div class="bar-secondary"
+                     style="width: 25.25%;"></div>
+            </div>
+
+            <small>
+                Search statistics recorded by the
+                backtracking implementation.
+                These counters measure different
+                aspects of search activity.
+            </small>
+
+        </div>
+
+        <h3>Alternative CSP Representations</h3>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+
+                <h3>Attribute-Based</h3>
+
+                <p>25 variables</p>
+
+                <p>5 initial values per variable</p>
+
+                <p>
+                    Compact logical constraints and
+                    small domains suitable for MRV
+                    and forward checking.
+                </p>
+
+            </div>
+
+            <div class="project-card">
+
+                <h3>House-Based</h3>
+
+                <p>25 variables</p>
+
+                <p>5 initial values per variable</p>
+
+                <p>
+                    Intuitive representation, but
+                    some attribute relationships
+                    require more complex constraints.
+                </p>
+
+            </div>
+
+            <div class="project-card"
+                 style="grid-column: 1 / -1;">
+
+                <h3>Permutation-Based</h3>
+
+                <p>5 variables</p>
+
+                <p>120 initial permutations per variable</p>
+
+                <p>
+                    Uniqueness within each category
+                    is built into the representation,
+                    although individual domains
+                    contain more values.
+                </p>
+
+            </div>
+
+        </div>
+
+        <h3>Solution Validation</h3>
+
+        <div class="metrics-grid">
+
+            <div class="metric-card">
+                <strong>14/14</strong>
+                <span>Clues Satisfied</span>
+            </div>
+
+            <div class="metric-card">
+                <strong>5/5</strong>
+                <span>AllDifferent Checks</span>
+            </div>
+
+            <div class="metric-card">
+                <strong>2</strong>
+                <span>Implemented Representations</span>
+            </div>
+
+        </div>
+
+        <p>
+            Independent assertions verified the
+            domains, binary constraints, original
+            clues, and uniqueness requirements.
+        </p>
+
+        <p>
+            A second implementation based on
+            category permutations produced exactly
+            the same unique solution as the
+            attribute-based implementation.
+        </p>
+
+        <h3>Results and Limitations</h3>
+
+        <p>
+            The attribute-based representation
+            provides a compact formulation because
+            most clues directly relate two attributes.
+        </p>
+
+        <p>
+            However, no representation is universally
+            superior. Computational performance depends
+            on variable selection, domain size,
+            constraint propagation, and search order.
+        </p>
+
+        <p>
+            The house-based representation was
+            discussed conceptually but was not
+            implemented or experimentally benchmarked.
+        </p>
+
+        <h3>Learning Takeaways</h3>
+
+        <p>
+            This assignment illustrates the importance
+            of problem representation in artificial
+            intelligence. Logical constraints can
+            reduce the search space by eliminating
+            inconsistent assignments before a complete
+            candidate solution is constructed.
+        </p>
+
+        <p>
+            Comparing different representations also
+            demonstrates that the same problem can
+            be formulated using different variables,
+            domains, and constraint structures.
+        </p>
+
+        <h3>Future Improvements</h3>
+
+        <ul class="project-list">
+            <li>Compare basic backtracking with MRV
+                and forward checking.</li>
+            <li>Investigate arc consistency techniques.</li>
+            <li>Measure execution time across
+                alternative representations.</li>
+            <li>Evaluate larger constraint
+                satisfaction problems.</li>
+        </ul>
+
+        <h3>Course Outcome and ABET Alignment</h3>
+
+        <div class="project-tags">
+
+            <span>CO1 — AI Techniques</span>
+
+            <span>SO1 — Engineering Problem Solving</span>
+
+        </div>
+
+        <p>
+            This project demonstrates problem
+            formulation, algorithm selection,
+            constraint modeling, and independent
+            solution verification.
+        </p>
+
+        <h3>References</h3>
+
+        <p>
+            Russell, S. J. and Norvig, P.
+            Artificial Intelligence: A Modern Approach,
+            4th Edition. Chapter 6:
+            Constraint Satisfaction Problems.
+        </p>
+
+        <a href="https://aimacode.github.io/aima-exercises/4e/6/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            AIMA — Constraint Satisfaction Problems
+
+        </a>
+
+        <button class="project-close"
+                type="button"
+                onclick="toggleZebraProject()">
+
+            Close Project
+
+        </button>
+
+    </div>
+
+</div>
+
+<script>
+
+    function toggleZebraProject() {
+
+        const project =
+            document.getElementById("zebra-project");
+
+        const button =
+            document.getElementById("zebra-button");
+
+        const opening = project.hidden;
+
+        project.hidden = !opening;
+
+        button.setAttribute(
+            "aria-expanded", opening
+        );
+
+        if (opening) {
+
+            button.textContent = "Hide Project −";
+
+            project.scrollIntoView({
+                block: "start"
+            });
+
+        } else {
+
+            button.textContent = "View Project +";
+
+            button.focus();
+
+        }
+
+    }
+
+</script>
+
     <!-- PYTHON VS NUMPY PROJECT DETAILS -->
 
     <div class="project-panel" id="numpy-project" hidden>
@@ -6011,7 +6509,8 @@
 
             <li>Assignment 02 — Search Algorithms</li>
             <li>Assignment 03 — Local Search Algorithms</li>
-            <li>Assignment 04 — Adversarial AI in Games</li>
+            <li>Assignment 04 — Adversarial AI in Games</li
+             <li>Assignment 05 — Zebra Puzzle and CSP</li>
 
         </ul>
 
